@@ -1,11 +1,23 @@
-<div align="center">
+# Bonnhi — Coding Instructor & Travel Journal
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+Personal interactive website, technical and travel blog journal, live code classroom, and travel atlas built with React, Vite, and Tailwind CSS.
 
-  <h1>Built with AI Studio</h2>
+## Local Development
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+```bash
+npm install
+npm run dev
+```
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## Production Build
 
-</div>
+```bash
+npm run build
+```
+
+## Deploying to GitHub Pages
+
+1. Push this repository to GitHub on the `main` branch.
+2. Open your repository **Settings → Pages**.
+3. Under **Build and deployment → Source**, select **GitHub Actions**.
+4. The included `.github/workflows/deploy.yml` workflow will build `dist/` and publish the live site automatically.

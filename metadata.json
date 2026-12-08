@@ -1,0 +1,6 @@
+{
+  "name": "Bonnhi — Coding Instructor & Travel Journal",
+  "description": "Personal interactive website, editorial blog journal, travel atlas, and live code classroom by Bonnhi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
